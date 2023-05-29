@@ -3,6 +3,8 @@ service: aws-bardo-amigo-api
 provider:
   name: aws
   runtime: nodejs18.x
+  environment:
+    OPENAI_KEY: REMOVED
 
 functions:
   hello:
