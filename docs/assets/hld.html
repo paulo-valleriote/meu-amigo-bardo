@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+  .tile { position: absolute; width: 130px; height: 130px; display: flex; align-items: center; justify-content: center; border-radius: 6px; }
+  .icon { position: static; }
+  .name { position: absolute; width: 240px; text-align: center; }
+  .name b { display: block; font-size: 18px; letter-spacing: -.01em; }
+  .name span { display: block; font-size: 14px; color: var(--muted); margin-top: 3px; }
+</style></head><body>
+<div style="width:1200px;height:300px;position:relative">
+  <div class="abs" style="left:668px;top:16px;width:482px;height:268px;border:1px dashed #b9c0ca;border-radius:6px"></div>
+  <div class="abs" style="left:684px;top:32px;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--muted)">SERVERLESS SERVICE</div>
+  <svg width="1200" height="300"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><polygon points="0,0 10,5 0,10" fill="#7b8594"/></marker></defs>
+    <path d="M182 145H288" marker-end="url(#a)" marker-start="url(#a)"/><text x="200" y="133">message</text>
+    <path d="M422 145H528" marker-end="url(#a)" marker-start="url(#a)"/><text x="440" y="133">text</text>
+    <path d="M662 145H743" marker-end="url(#a)"/><text x="675" y="133">webhook</text>
+    <path d="M877 145H973" marker-end="url(#a)"/><text x="884" y="133">dispatch</text>
+    <path d="M973 185H877" marker-end="url(#a)"/><text x="900" y="205">result</text>
+    <path d="M743 185H662" marker-end="url(#a)"/><text x="672" y="205">reply</text>
+  </svg>
+  <!-- external: person for the user, paper plane for Telegram, server for Dialogflow -->
+  <svg class="abs" style="left:69px;top:80px" viewBox="0 0 24 24" width="92" height="92" fill="none" stroke="#4a5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+  <div class="name" style="left:-5px;top:182px"><b>Player</b><span>sends a message</span></div>
+  <svg class="abs" style="left:309px;top:80px" viewBox="0 0 24 24" width="92" height="92" fill="none" stroke="#4a5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+  <div class="name" style="left:235px;top:182px"><b>Telegram</b><span>chat app</span></div>
+  <svg class="abs" style="left:549px;top:80px" viewBox="0 0 24 24" width="92" height="92" fill="none" stroke="#4a5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/><path d="M7 7h.01M7 17h.01M12 7h5M12 17h5"/></svg>
+  <div class="name" style="left:475px;top:182px"><b>Dialogflow</b><span>intent matching</span></div>
+  <!-- inside: components on tinted tiles -->
+  <div class="tile" style="left:745px;top:80px;background:color-mix(in srgb,#2557d6 10%,#fff);border:1px solid var(--border)"><svg class="icon" viewBox="0 0 24 24" width="64" height="64" style="color:#2557d6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6M9 12c4 0 3-7 8-7h4M9 12c4 0 3 7 8 7h4M9 12h12M18 2l3 3-3 3M18 9l3 3-3 3M18 16l3 3-3 3"/></svg></div>
+  <div class="name" style="left:690px;top:222px"><b>Orchestrator</b><span>POST /orchestrator</span></div>
+  <div class="tile" style="left:975px;top:80px;background:color-mix(in srgb,#b4690e 10%,#fff);border:1px solid var(--border)"><svg class="icon" viewBox="0 0 24 24" width="64" height="64" style="color:#b4690e" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/></svg></div>
+  <div class="name" style="left:920px;top:222px"><b>Actions</b><span>dices, attributes, hitDice</span></div>
+</div>
+</body></html>
